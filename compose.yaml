@@ -1,0 +1,23 @@
+# Lucea Discover: interface and local engine in one container.
+name: lucea-discover
+services:
+  lucea:
+    build: .
+    image: lucea-discover:dev
+    restart: unless-stopped
+    environment:
+      LUCEA_BIND: 0.0.0.0
+      LUCEA_DB: /data/core.sqlite
+      LUCEA_ARCHIVE: /archive
+    ports:
+      - "${LUCEA_HOST_BIND:-127.0.0.1}:${LUCEA_HOST_PORT:-8088}:8080"
+    volumes:
+      - lucea_data:/data
+      - type: bind
+        source: ${LUCEA_ARCHIVE_HOST:?Imposta LUCEA_ARCHIVE_HOST sul percorso assoluto dell'archivio}
+        target: /archive
+        read_only: true
+        bind:
+          create_host_path: false
+volumes:
+  lucea_data:

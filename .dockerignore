@@ -1,0 +1,23 @@
+# Il contesto di build contiene solo ciò che serve alle due fasi del Dockerfile.
+**
+!Dockerfile
+!LICENSE
+!THIRD_PARTY_NOTICES.md
+!requirements.txt
+!docs
+!docs/licenses
+!docs/licenses/Vue-MIT.txt
+!src
+!src/**
+!frontend
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!frontend/src
+!frontend/src/**
+!frontend/public
+!frontend/public/**
+**/__pycache__
+**/*.pyc

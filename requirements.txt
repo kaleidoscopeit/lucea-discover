@@ -1,0 +1,4 @@
+# PyMuPDF e MuPDF: AGPL-3.0 / licenza commerciale Artifex.
+PyMuPDF==2.2
+# Rilevamento euristico delle codifiche; LGPL-2.1-or-later.
+chardet==5.2.0

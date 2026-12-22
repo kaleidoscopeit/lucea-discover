@@ -1,0 +1,29 @@
+# Pubblica soltanto i componenti del prodotto e la documentazione destinata agli utenti.
+/*
+!/.gitignore
+!/.dockerignore
+!/.github/
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/Dockerfile
+!/compose.yaml
+!/requirements.txt
+!/docs/
+!/frontend/
+!/src/
+
+# Materiale locale e generato; non eliminare questi file dal workspace.
+/_local/
+/frontend/node_modules/
+/frontend/dist/
+**/__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.env
+.env.*
+*.log
+.DS_Store
